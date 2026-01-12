@@ -1,0 +1,2 @@
+# AWS
+to check gitignore
